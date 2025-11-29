@@ -1,0 +1,5 @@
+PRODUCTS = {
+    "product1.pdf": 10,  # 10 USD
+    "product2.pdf": 20,  # 20 USD
+    "product3.pdf": 15,  # 15 USD
+}

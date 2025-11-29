@@ -1,0 +1,4 @@
+mybotfiles/
+   spike_detector_mt5.zip
+   boom_and_crash_indicator.rar
+   crypto_strategy.pdf
